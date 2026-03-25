@@ -2,7 +2,7 @@
 
 A modern Android application demonstrating best practices in Jetpack Compose, 
 Clean Architecture, and Reactive Programming.
-In this project there are no REST Api to retrieve data, they are store ina json file
+In this project there are no REST Api to retrieve data, they are store in a json file
 
 ## 🛠 Tech Stack & Architecture
 - **Language:** Kotlin
